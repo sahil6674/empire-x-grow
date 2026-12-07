@@ -32,7 +32,7 @@ const Navbar = () => {
             onClick={() => setIsOpen(!isOpen)}
             className='block lg:hidden'
           >
-            {isOpen ? <X className='text-blue'/> : <Menu className='text-blue'/>}
+            {isOpen ? <X className='text-blue-400'/> : <Menu className='text-blue-400'/>}
           </button>
         </div>
 
