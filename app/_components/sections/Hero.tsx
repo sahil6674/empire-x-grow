@@ -5,8 +5,8 @@ import Link from 'next/link'
 export const Hero = () => {
   return (
     <>
-      <section id='home' className="flex px-5 pt-20 h-screen bg-black">
-        <div className='home-col-1 md:basis-2/3 flex flex-col justify-between sm:justify-evenly sm:py-0'>
+      <section id='home' className="flex px-3 md:px-5 pt-20 h-screen bg-black">
+        <div className='home-col-1 md:basis-2/3 flex flex-col md:justify-between justify-evenly md:py-3'>
           <div className='w-fit flex items-center gap-4 text-amber-500 text-sm bg-white/10 border rounded-2xl border-amber-500 py-1.5 px-4'>
             <span className='circle h-2 w-2 rounded-full bg-amber-500 animate-pulse shadow-[0_0_10px_4px_rgba(245,158,11,0.6)]'></span>
             <p className='uppercase tracking-widest'>DIGITAL SOLUTIONS FOR YOUR BUSINESS</p>
