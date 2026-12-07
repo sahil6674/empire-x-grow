@@ -13,7 +13,7 @@ export const Hero = () => {
           </div>
           <h1 className='md:leading-16 text-5xl md:text-6xl font-semibold'>We Turn Your Ideas into Strategy and Your Strategy into <span className='md:text-7xl text-amber-500'>Success.</span></h1>
           <p className='text-lg tracking-wide leading-6 text-gray-400 sm:w-[80%]'>From video shoots and editing to designing, social media, ads, websites and software, EmpireXGrow gives your business everything it needs to get noticed, get leads and grow, all under one roof.</p>
-          <div className='flex flex-col gap-6 flex-row md:flex-col gap-3 md:gap-5'>
+          <div className='flex gap-6 flex-row gap-3 md:gap-5'>
             <Link href="#contact">
               <BlueButton text='Start a Project ➜' />
             </Link>
