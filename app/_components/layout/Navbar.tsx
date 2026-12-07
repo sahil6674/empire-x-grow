@@ -13,7 +13,7 @@ const Navbar = () => {
   return (
     <>
       <nav className='fixed top-0 w-full z-50 bg-black'>
-        <div className='flex justify-between items-center h-15 text-amber-400  px-5 py-10'>
+        <div className='flex justify-between items-center h-15 text-amber-400 px-3 md:px-5 py-10'>
           <Image src="/logo-2.png" alt="Logo" height={100} width={200} />
           <ul className='hidden lg:flex gap-10 items-center text-[15px]'>
             <li className='transition duration-300 hover:-translate-y-1 hover:text-white'><Link href="#home">Home</Link></li>
